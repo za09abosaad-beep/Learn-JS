@@ -1726,10 +1726,40 @@ Ouput
 
 
 
-// 4
+// // 4
+// let div1 =document.getElementsByTagName("div")[0]
+// let div2 =document.getElementsByTagName("div")[1]
+// let temp= div1.innerHTML
 
+// div1.innerHTML = div2.innerHTML
+// div1.title = div2.title
+// div2.title = div2.className
+// div2.innerHTML = `${temp} ${document.getElementsByTagName("div").length}`
 
+// // better
+// let div1 = document.getElementsByTagName("div")[0];
+// let div2 = document.getElementsByTagName("div")[1];
 
+// let temp = div1.innerHTML;
+// let tempTitle = div1.title;
+
+// div1.innerHTML = div2.innerHTML;
+// div1.title = div2.title;
+
+// div2.title = tempTitle;
+// div2.innerHTML = `${temp} ${document.getElementsByTagName("div").length}`;
 // Output
 // <div class="one" title="one">One</div>
 // <div class="two" title="two">Two 2</div>
+
+//  5
+// let images = document.querySelectorAll("img");
+
+// for (let i = 0; i < images.length; i++) { 
+
+// images[i].hasAttribute("alt") ? images[i].setAttribute("alt", "Old") : images[i].setAttribute("alt", "Elzero New");
+// }
+// الخطا images[i].hasAttribute("alt") === true
+
+
+// 6
