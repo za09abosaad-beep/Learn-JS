@@ -1495,7 +1495,7 @@
 // The Object To Work With
 // let myFavGames = {
 
-  
+
 //   "Trinity Universe": {
 //     publisher: "NIS America",
 //     price: 40,
@@ -1763,3 +1763,89 @@ Ouput
 
 
 // 6
+// varaubles
+// let myform = document.forms[0]
+// let myinputs = document.querySelectorAll(".input");
+// let numberInputs = document.querySelector('[name="elements"]')
+// let textInput = document.querySelector('[name="texts"]');
+// let mydiv = document.querySelector('select[name="type"]');
+// let mycreat = document.querySelector("[type='submit']")
+// let myresultdiv = document.querySelector(".results")
+// // styling
+// myform.style.cssText = "display: flex; flex-direction: column; gap: 10px; width: 100%; margin: auto; padding: 20px ;"
+// myinputs.forEach((input) => {
+//   input.style.cssText = "height: 30px; padding: 5px; width: 300px; margin:auto";
+// });
+// mycreat.style.cssText = "background-color: #0b5822; color: white; border: none; padding: 10px; border-radius: 3px; cursor: pointer; width:315px; margin:auto";
+// myresultdiv.style.cssText = "display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; margin-top: 20px;"
+// mydiv.style.cssText = "height: 36px; padding: 0px ; width: 315px;margin: auto;"
+// // functioning
+// myform.onsubmit = function (e) {
+//   e.preventDefault();
+//   myresultdiv.innerHTML = "";
+//   let numberValue = numberInputs.value;
+//   for (let i = 0; i < numberValue; i++) {
+//     let others = document.createElement(mydiv.value)
+//     myresultdiv.append(others);
+//     others.textContent = textInput.value;
+//     others.setAttribute("class", "box");
+//     others.setAttribute("title", "Element");
+//     others.style.cssText = "padding: 10px; border-radius: 5px; background-color: #f08000;text-align: center; color: white; font-size: 18px;"
+//     others.setAttribute("id", `element-${++i}`);
+
+//   }
+// };
+
+
+// 7
+// document.addEventListener("DOMContentLoaded", function () {
+//   let allLinks = document.querySelectorAll("a");
+
+//   for (let i = 0; i < allLinks.length; i++) {
+//     if (
+//       allLinks[i].classList.contains("open") &&
+//       allLinks[i].textContent.trim() === "Elzero"
+//     ) {
+//       window.open(allLinks[i].href, "_blank");
+//     }
+//   }
+// });
+
+// 8
+
+
+// 9
+// let maindiv =document.getElementsByClassName('our-element')
+// let removal= document.querySelectorAll("p")
+// let text1 = document.createTextNode("Start")
+// let text2 = document.createTextNode("End")
+
+// let fridst = document.createElement('div')
+// fridst.className = "start"
+// fridst.title = "Start Element"
+// fridst.setAttribute("data-value", "Start")
+// fridst.appendChild(text1)
+// let latest = document.createElement('div')
+// latest.className = "end"
+// latest.title = "End Element"
+// latest.setAttribute("data-value", "End")
+// latest.appendChild(text2)
+// removal[0].remove()
+
+// maindiv[0].before(fridst)
+// maindiv[0].after(latest)
+
+
+//Output
+//<div class="start" title="Start Element" data-value="Start">Start</div>
+//<div class="our-element">Our Element</div>
+//<div class="end" title="End Element" data-value="End">End</div> 
+
+// 10
+// let myspan= document.querySelector("div")
+// let elzero = myspan.childNodes[4]
+// console.log(elzero.textContent.trim())
+
+
+// 11
+
