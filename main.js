@@ -1814,6 +1814,11 @@ Ouput
 // 8
 
 
+
+
+
+
+
 // 9
 // let maindiv =document.getElementsByClassName('our-element')
 // let removal= document.querySelectorAll("p")
@@ -1849,3 +1854,18 @@ Ouput
 
 // 11
 
+// let mine = document.body.children;
+// for (let i=0; i<mine.length; i++) {
+//   mine[i].addEventListener("click", function() {
+//     console.log(`This Is ${this.tagName.toLowerCase()} Element`);
+//   });
+// }
+
+
+// //  طريقه افضل بتخلي الحدث مره واحدهمش زي اللي فوق 5 مرات 
+// document.body.addEventListener("click", function (e) {
+//   console.log(`This Is ${e.target.tagName.toLowerCase()} Element`);
+// });
+
+
+//  challing
