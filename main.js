@@ -1812,6 +1812,60 @@ Ouput
 // });
 
 // 8
+// AI 
+
+// const currentElement = document.querySelector(".current");
+// const addInput = document.querySelector(".classes-to-add");
+// const removeInput = document.querySelector(".classes-to-remove");
+// const classesList = document.querySelector(".classes-list div");
+
+// // Add Classes
+// addInput.addEventListener("blur", function () {
+//   if (addInput.value.trim() !== "") {
+//     const classes = addInput.value.toLowerCase().trim().split(/\s+/);
+
+//     classes.forEach((className) => {
+//       currentElement.classList.add(className);
+//     });
+//   }
+
+//   addInput.value = "";
+//   showClasses();
+// });
+
+// // Remove Classes
+// removeInput.addEventListener("blur", function () {
+//   if (removeInput.value.trim() !== "") {
+//     const classes = removeInput.value.toLowerCase().trim().split(/\s+/);
+
+//     classes.forEach((className) => {
+//       currentElement.classList.remove(className);
+//     });
+//   }
+
+//   removeInput.value = "";
+//   showClasses();
+// });
+
+// // Display Classes
+// function showClasses() {
+//   classesList.innerHTML = "";
+
+//   const classes = Array.from(currentElement.classList).sort();
+
+//   if (classes.length === 0) {
+//     classesList.textContent = "No Classes To Show";
+//   } else {
+//     classes.forEach((className) => {
+//       const span = document.createElement("span");
+//       span.textContent = className;
+//       classesList.appendChild(span);
+//     });
+//   }
+// }
+
+// // Initial Display
+// showClasses();
 
 
 
